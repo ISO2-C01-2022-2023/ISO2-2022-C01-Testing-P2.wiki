@@ -1,5 +1,5 @@
 # Informe de plan de mantenimiento
-## Estado inicial
+## Estado inicial y estudio de posibles cambios
 
 Los informes producidos PMD y Findbugs indican los fallos siguientes:
 
