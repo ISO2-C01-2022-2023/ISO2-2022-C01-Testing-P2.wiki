@@ -1,0 +1,13 @@
+# Informe de plan de mantenimiento
+## Estado inicial
+
+Los informes producidos PMD y Findbugs indican los fallos siguientes:
+
+_Informe PMD:_
+
+![m1](https://user-images.githubusercontent.com/92174955/209008741-0e4e4c06-41ec-4cce-aaa0-67b5ed1ed7f7.jpeg)
+![m2](https://user-images.githubusercontent.com/92174955/209008755-07c4c6bc-328f-4aa8-ad82-f37d0fb4d29a.jpeg)
+![m3](https://user-images.githubusercontent.com/92174955/209008770-674380b5-7242-44ef-9cef-7a6d765a9f4e.jpeg)
+
+_Informe Findbugs:_
+
