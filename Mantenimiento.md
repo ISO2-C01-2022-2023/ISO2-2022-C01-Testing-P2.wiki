@@ -63,5 +63,5 @@ Todos ellos han sido cerrados de forma satisfactoria. Más información ha sido 
 ## Uso de ramas para cambios en mantenimiento
 
 ## Estado del sistema tras los cambios
-Si se ha accedido a los comentarios del commit Triangulo 0.1.2 podemos ver que existe una solución sencilla para el bug, pero tras estudiar la solución hemos concluido que es preferible no corregirlo. Al solucionar el bug se pierde cobertura, además no se podrá cubrir nunca esa parte del código (o eso creemos) ya que posibles entradas que podrían llegar al default son controladas antes de llegar a éste.
+Si se ha accedido a los comentarios del commit Triangulo 0.1.2 podemos ver que existe una solución sencilla para el bug, pero tras estudiar la solución hemos concluido que es preferible no corregirlo. Al solucionar el bug se pierde cobertura, además no se podrá cubrir nunca esa parte del código (o eso creemos) ya que posibles entradas que podrían llegar al default son controladas antes de llegar a éste. Por lo que nuestro informe final de findbugs sería el siguiente.
 ![cn1](https://user-images.githubusercontent.com/92174955/209015854-b08076d0-5890-441b-905c-51278ece8006.jpeg)
