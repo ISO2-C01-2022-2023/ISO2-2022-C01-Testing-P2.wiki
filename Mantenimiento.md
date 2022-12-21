@@ -19,3 +19,10 @@ _Informe Findbugs:_
 
 ![mf1](https://user-images.githubusercontent.com/92174955/209009135-10838346-8e4f-4571-930c-3b872fc6a48b.jpeg)
 
+---
+
+## Estudio de posibles cambios
+
+## Análisis e impacto de los posibles cambios
+
+Tras estudiar la posibilidad de solucionar el bug de la clase control_Triangulo, hemos decidido que agregar la opción default al switch no tendría sentido, ya que nunca se podría alcanzar esa opción, afectando así a la cobertura. Si se desea comprobar estos hechos hemos dejado comentado ese fragmento del código de la clase control_Triangulo.
