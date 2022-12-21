@@ -56,6 +56,8 @@ El registro de aprobación es aprobado el día 21/12. Se adjunta captura de los 
 
 ![g1](https://user-images.githubusercontent.com/92174955/209018581-8b16c1b2-2179-4cb8-8cea-e04d38069050.JPG)
 
+Todos ellos han sido cerrados de forma satisfactoria. Más información ha sido añadida dentro de cada commit como comentario después del cierre de este.
+
 # Informe de ejecución
 
 ## Uso de ramas para cambios en mantenimiento
