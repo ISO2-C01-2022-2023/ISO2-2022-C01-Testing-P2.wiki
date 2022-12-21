@@ -20,9 +20,29 @@ _Informe Findbugs:_
 ![mf1](https://user-images.githubusercontent.com/92174955/209009135-10838346-8e4f-4571-930c-3b872fc6a48b.jpeg)
 
 ---
-
+# Informe de diagnóstico
 ## Estudio de posibles cambios
+Los posibles cambios al sistema para solucionar los problemas detectados  serían los siguientes:
+
+* Bug en Main - La solución en principio es sencilla y sería especificar una codificación, en nuestro caso UTF-8.
+* Bug en control_Triangulo (método saberTipo())- La solución igual que la anterior es sencilla, bastaría con agregar la opción default al switch.
 
 ## Análisis e impacto de los posibles cambios
 
 Tras estudiar la posibilidad de solucionar el bug de la clase control_Triangulo, hemos decidido que agregar la opción default al switch no tendría sentido, ya que nunca se podría alcanzar esa opción, afectando así a la cobertura. Si se desea comprobar estos hechos hemos dejado comentado ese fragmento del código de la clase control_Triangulo.
+
+## Correciones que se llevarán a cabo
+
+## Criterio de prioridad
+
+## Asignación de tareas
+
+## Plan de mantenimiento
+
+## Registro de aprobación
+
+# Informe de ejecución
+
+## Uso de ramas para cambios en mantenimiento
+
+## Estado del sistema tras los cambios
