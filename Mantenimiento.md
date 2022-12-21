@@ -35,17 +35,29 @@ Tras estudiar la posibilidad de solucionar el bug de la clase control_Triangulo,
 
 | Cambio  | Prioridad |
 | ------------- | ------------- |
-| Codificación Main  | Alta  |
+| Codificación Scanner clase Main  | Alta  |
 | Añadir default a saberTipo() | Media-baja  |
 
 ## Asignación de tareas
 
+Ya que el plan para realizar esta práctica era hacer el trabajo correspondiente por parejas, decidimos que unificaremos el esfuerzo y tiempo, trabajando de forma conjunta.
+
 ## Plan de mantenimiento
 
+| Cambio  | Esfuerzo (Tiempo) | Hora límite |
+| ------------- | ------------- | ------------- | 
+| Codificación Scanner clase Main | 15 min  | 22:15 |
+| Añadir default a saberTipo()  | 30 min  | 22:45 |
+| Informes | 1h | 23:45 |
+
 ## Registro de aprobación
+
+El registro de aprobación es aprobado el día 21/12. Para la correcta verificación se adjunta una captura del informe Findbugs, indicando que los cambios pertinentes se han realizado de forma satisfactoria. 
+![cn1](https://user-images.githubusercontent.com/92174955/209015854-b08076d0-5890-441b-905c-51278ece8006.jpeg)
 
 # Informe de ejecución
 
 ## Uso de ramas para cambios en mantenimiento
 
 ## Estado del sistema tras los cambios
+
