@@ -63,7 +63,7 @@ Todos ellos han sido cerrados de forma satisfactoria. Más información ha sido 
 ## Uso de ramas para cambios en mantenimiento
 
 
-Para tratar con el mantenimiento, se crea la rama Mantenimiento, que contendrá los informes y cambios correspondientes a los incrementos de estos. A su vez, en caso de que los cambios sean fructíferos, se planteará la opción de realizar un pull&request hacia la rama main, con el objetivo de incrementar esta hasta su versión 1.0.0, ya con el mantenimiento comprobado.
+Para tratar con el mantenimiento, se crea la rama Mantenimiento, que contendrá los informes y cambios correspondientes a los incrementos de estos. A su vez, en caso de que los cambios sean fructíferos, se planteará la opción de realizar un pull&request hacia la rama main, con el objetivo de incrementar esta hasta su versión 0.1.3, ya con el mantenimiento comprobado.
 
 ## Estado del sistema tras los cambios
 Si se ha accedido a los comentarios del commit Triangulo 0.1.2 podemos ver que existe una solución sencilla para el bug, pero tras estudiar la solución hemos concluido que es preferible no corregirlo. Al solucionar el bug se pierde cobertura, además no se podrá cubrir nunca esa parte del código (o eso creemos) ya que posibles entradas que podrían llegar al default son controladas antes de llegar a éste. Por lo que nuestro informe final de findbugs sería el siguiente.
