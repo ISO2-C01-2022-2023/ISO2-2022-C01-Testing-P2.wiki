@@ -52,8 +52,9 @@ Ya que el plan para realizar esta práctica era hacer el trabajo correspondiente
 
 ## Registro de aprobación
 
-El registro de aprobación es aprobado el día 21/12. Para la correcta verificación se adjunta una captura del informe Findbugs, indicando que los cambios pertinentes se han realizado de forma satisfactoria. 
-![cn1](https://user-images.githubusercontent.com/92174955/209015854-b08076d0-5890-441b-905c-51278ece8006.jpeg)
+El registro de aprobación es aprobado el día 21/12. Se adjunta captura de los issues creados relativos a la tarea de corrección realizada.
+
+![g1](https://user-images.githubusercontent.com/92174955/209018581-8b16c1b2-2179-4cb8-8cea-e04d38069050.JPG)
 
 # Informe de ejecución
 
@@ -61,3 +62,4 @@ El registro de aprobación es aprobado el día 21/12. Para la correcta verificac
 
 ## Estado del sistema tras los cambios
 
+![cn1](https://user-images.githubusercontent.com/92174955/209015854-b08076d0-5890-441b-905c-51278ece8006.jpeg)
