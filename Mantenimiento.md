@@ -31,9 +31,12 @@ Los posibles cambios al sistema para solucionar los problemas detectados  sería
 
 Tras estudiar la posibilidad de solucionar el bug de la clase control_Triangulo, hemos decidido que agregar la opción default al switch no tendría sentido, ya que nunca se podría alcanzar esa opción, afectando así a la cobertura. Si se desea comprobar estos hechos hemos dejado comentado ese fragmento del código de la clase control_Triangulo.
 
-## Correciones que se llevarán a cabo
-
 ## Criterio de prioridad
+
+| Cambio  | Prioridad |
+| ------------- | ------------- |
+| Codificación Main  | Alta  |
+| Añadir default a saberTipo() | Media-baja  |
 
 ## Asignación de tareas
 
